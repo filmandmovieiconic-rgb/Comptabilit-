@@ -1,0 +1,27 @@
+{
+  "name": "law-firm-rp-site",
+  "version": "1.0.0",
+  "description": "Site web du cabinet d’avocats Nardo & Partners (Node.js + SQLite)",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "node backend/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/filmandmovieiconic-rgb/law-firm-rp-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/filmandmovieiconic-rgb/law-firm-rp-site/issues"
+  },
+  "homepage": "https://github.com/filmandmovieiconic-rgb/law-firm-rp-site#readme",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "sqlite3": "^5.0.2"
+  }
+}

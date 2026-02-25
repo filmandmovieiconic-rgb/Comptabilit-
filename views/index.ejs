@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Law Firm RP</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Law Firm RP</h1>
+    <% if (user) { %>
+      <a href="/dashboard"><button>Dashboard</button></a>
+      <a href="/logout"><button>Logout</button></a>
+    <% } else { %>
+      <a href="/login"><button>Login</button></a>
+    <% } %>
+  </header>
+  <main>
+    <h2>Bienvenue sur l'intranet du cabinet RP</h2>
+    <p>Gestion réaliste des activités et de la comptabilité RP.</p>
+  </main>
+</body>
+</html>
